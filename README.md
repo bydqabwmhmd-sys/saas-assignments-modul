@@ -18,3 +18,30 @@
   "decision": "approved",
   "feedback": "تنفيذ جيد جداً، يرجى الانتباه لتوثيق الدوال."
 }
+تشغيل الهجرات والاختبارات
+Bash
+
+
+php artisan migrate
+php artisan test --filter=AssignmentReviewTest
+تنسيق الكود والتحليل الساكن (Laravel Pint & Larastan / PHPStan)
+1. Laravel Pint (تنسيق الكود)
+فحص الكود دون تعديل الملفات:
+
+Bash
+
+
+./vendor/bin/pint --test
+تطبيق التنسيق تلقائياً:
+
+Bash
+
+
+./vendor/bin/pint
+2. Larastan / PHPStan (التحليل الساكن)
+تشغيل التحليل الساكن على مستوى المشروع أو مجلد الوحدة:
+
+Bash
+
+
+./vendor/bin/phpstan analyse
